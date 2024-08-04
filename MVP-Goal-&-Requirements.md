@@ -2,7 +2,7 @@
 Develop the library management system's website UI and admin functionality, 
 inspired by existing https://jurmala.biblioteka.lv/AlisePAC LMS.
 
-### MVP Requirements
+### Requirements
 **As a visitor, I should be able to:**
 - search books by title or author without the need to authenticate
 - view all book actions like order or join the queue, but the action will require authentication
