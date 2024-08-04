@@ -20,3 +20,11 @@ The following are the items that I'm planning to develop further.
 - [ ] Delete book orders older than 1 year
 - [ ] Preserve deleted order history for a certain amount of time - e.g. 30 days 
 - [ ] Allow member to upload their profile picture.
+
+
+**Adhoc items / Questions to resolve** 
+- [ ] add a cron job pinging https://django-libraryms.onrender.com/
+    - Seems every 15mins render server worker is shutting down
+- [ ] TESTS: Cover all models and API endpoints primarily
+- [ ] can Book.clean() be somehow leveraged for reservation status checking?
+- [ ] set up rate limiter for all auth-demanding requests
