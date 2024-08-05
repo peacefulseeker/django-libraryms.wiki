@@ -6,7 +6,7 @@ The following are the items that I'm planning to develop further.
 - [ ] Notify the member as soon as the order is processed and the book is ready to be issued(or refused for some reason)
 - [ ] Display amount of members in the queue for a certain book.
 - [ ] Add reservation extend/renew functionality
-- [ ] Allow members to request password reset or change password from their profile
+- [ ] Allow authorized members to request password reset or change password from their profile
 
 **Prio II**
 - [ ] Limit amount of books in a queue
