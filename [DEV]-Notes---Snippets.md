@@ -56,6 +56,11 @@ l.has_usable_password() # False
 # get installled app models
 from django.apps import apps
 models = apps.get_models()
+
+# get native app/model label
+from django.contrib.auth.models import Group
+Group._meta.label
+'auth.Group'
 ```
 
 
@@ -83,7 +88,8 @@ src/manage.py flush
 ```
 ### Data dumpa & load
 ``` shell
-src/manage.py dumpdata books users > db.json
+# users, books, group(django auth) apps
+src/manage.py dumpdata books users auth.Group > db/dump.json
 docker-compose cp db.json web:/app
 src/manage.py loaddata db.json
 ```
