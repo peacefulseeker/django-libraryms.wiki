@@ -2,8 +2,8 @@ The following are the items that I'm planning to develop further.
 
 **Prio I**
 - [ ] Allow visitors to request registration to be approved by the librarian
-- [ ] Notify the librarian about incoming order
-- [ ] Notify the member as soon as the order is processed and the book is ready to be issued(or refused for some reason)
+- [x] Notify the librarian about incoming order
+- [x] Notify the member as soon as the order is processed and the book is ready to be issued(or refused for some reason)
 - [ ] Display amount of members in the queue for a certain book.
 - [ ] Add reservation extend/renew functionality
 - [ ] Allow authorized members to request password reset or change password from their profile
@@ -23,7 +23,7 @@ The following are the items that I'm planning to develop further.
 
 
 **Adhoc items / Questions to resolve** 
-- [ ] add a cron job pinging https://django-libraryms.onrender.com/
+- [x] add a cron job pinging https://django-libraryms.onrender.com/
     - Seems every 15mins render server worker is shutting down
 - [ ] TESTS: Cover all models and API endpoints primarily
 - [ ] can Book.clean() be somehow leveraged for reservation status checking?
