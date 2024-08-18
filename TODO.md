@@ -9,7 +9,7 @@ The following are the items that I'm planning to develop further.
 - [ ] Allow authorized members to request password reset or change password from their profile
 
 **Prio II**
-- [ ] Limit amount of books in a queue
+- [x] Limit amount of books in a queue
 - [ ] Implement a fines system in case members do not return the book in time (e.g. 5 cents for each over-due day)
     - For now, members will have to pay the fine once he or she arrives at the library to return the book.
 - [ ] Add book location reference(which library in city)
