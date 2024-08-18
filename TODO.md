@@ -25,6 +25,6 @@ The following are the items that I'm planning to develop further.
 **Adhoc items / Questions to resolve** 
 - [x] add a cron job pinging https://django-libraryms.onrender.com/
     - Seems every 15mins render server worker is shutting down
-- [ ] TESTS: Cover all models and API endpoints primarily
+- [x] TESTS: Cover all models and API endpoints primarily
 - [ ] can Book.clean() be somehow leveraged for reservation status checking?
 - [ ] set up rate limiter for all auth-demanding requests
