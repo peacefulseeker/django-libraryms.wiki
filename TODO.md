@@ -4,7 +4,7 @@ The following are the items that I'm planning to develop further.
 - [ ] Allow visitors to request registration to be approved by the librarian
 - [x] Notify the librarian about incoming order
 - [x] Notify the member as soon as the order is processed and the book is ready to be issued(or refused for some reason)
-- [ ] Display amount of members in the queue for a certain book.
+- [x] Display amount of members in the queue for a certain book.
 - [ ] Add reservation extend/renew functionality
 - [ ] Allow authorized members to request password reset or change password from their profile
 
