@@ -1,13 +1,13 @@
 The following are the items that I'm planning to develop further.
 
 **Prio I**
+- [ ] Add reservation extend/renew functionality.
 - [x] Allow visitors to request registration to be approved by the librarian.
 - [x] Notify the librarian about incoming order.
 - [x] Notify the member as soon as the order is processed and the book is ready to be issued(or refused for some reason).
 - [x] Display amount of members in the queue for a certain book.
-- [ ] Add reservation extend/renew functionality.
-- [ ] Allow members to request a password reset.
-- [ ] Allow members to change the password from their profile.
+- [x] Allow members to request a password reset.
+- [x] Allow members to change the password from their profile.
 
 **Prio II**
 - [x] Limit amount of books in a queue
