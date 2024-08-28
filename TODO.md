@@ -1,6 +1,7 @@
 The following are the items that I'm planning to develop further.
 
 **Prio I**
+- [ ] Send issued book reservation due date reminder 
 - [ ] Add reservation extend/renew functionality.
 - [x] Allow visitors to request registration to be approved by the librarian.
 - [x] Notify the librarian about incoming order.
@@ -16,7 +17,6 @@ The following are the items that I'm planning to develop further.
 - [ ] Add book location reference(which library in city)
 - [ ] Add book shelf relation(which shelf in the library)
 - [ ] Setup basic site localization - lv/en/ru
-- [ ] Send issued book reservation due date reminder 
 
 **Prio III**
 - [ ] Delete book orders older than 1 year
