@@ -25,6 +25,12 @@ poetry config --list
 petry add --group dev # add to dev deps
 poetry install --no-dev # skip installing dev deps
 
+# show outdated packages
+poetry show -o
+
+# show latest packages
+poetry show -l
+
 ```
 
 
