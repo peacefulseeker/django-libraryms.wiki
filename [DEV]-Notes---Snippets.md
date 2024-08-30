@@ -192,3 +192,9 @@ client.get_object(
     Key="books/covers/12-year-slave.jpg"
 )
 ```
+
+### PNPM / Node
+```shell
+# upgrade pnpm itself
+pnpm self-update
+```
