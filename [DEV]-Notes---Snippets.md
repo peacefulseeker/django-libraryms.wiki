@@ -23,6 +23,7 @@ poetry config --list
 # virtualenvs.in-project = true is responsible for creating .venv within project root(needed for vscode)
 
 petry add --group dev # add to dev deps
+poetry install --with dev # install added dev packages
 poetry install --no-dev # skip installing dev deps
 
 # show outdated packages
