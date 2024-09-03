@@ -2,7 +2,7 @@ The following are the items that I'm planning to develop further.
 
 **Prio I**
 - [x] Send issued book reservation due date reminder 
-- [ ] Add reservation extend/renew functionality.
+- [x] Add reservation extend/renew functionality.
 - [x] Allow visitors to request registration to be approved by the librarian.
 - [x] Notify the librarian about incoming order.
 - [x] Notify the member as soon as the order is processed and the book is ready to be issued(or refused for some reason).
